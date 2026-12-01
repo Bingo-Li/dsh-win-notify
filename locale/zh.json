@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Windows 桌面通知",
+    "description": "任务完成或需要审批时，通过 Windows Toast 通知告知。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "format": 1,
+  "title": { "en": "DSH community plugin indexes", "zh": "DSH 社区插件索引" },
+  "description": {
+    "en": "A custom plugin index with Windows desktop notifications for DSH.",
+    "zh": "包含 DSH Windows 桌面通知插件的自定义插件索引。"
+  },
+  "metadata": {
+    "categories": {},
+    "labels": {},
+    "sortKeys": {}
+  },
+  "plugins": [
+    {
+      "name": "dsh-win-notify",
+      "title": {
+        "en": "Windows Desktop Notifications",
+        "zh": "Windows 桌面通知"
+      },
+      "description": {
+        "en": "Windows Toast notifications when a DSH task completes or needs approval.",
+        "zh": "任务完成或需要审批时，通过 Windows Toast 通知告知。"
+      },
+      "metadata": {
+        "keywords": ["windows", "toast", "notification", "approval", "desktop"],
+        "labels": [],
+        "sortKeys": {}
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1796040000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/REPLACE_ME/dsh-win-notify.git",
+            "commit": "0000000000000000000000000000000000000000"
+          },
+          "engines": { "dsh": ">=0.2.0 <0.3.0" }
+        }
+      ]
+    }
+  ]
+}

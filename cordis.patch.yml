@@ -1,0 +1,12 @@
+- insert:
+    - id: dsh-win-notify
+      name: dsh-win-notify
+      disabled: false
+      config:
+        enabled: true
+        notifyOnComplete: true
+        notifyOnApproval: true
+        notifyOnError: false
+        notifySubagents: false
+        dedupeMs: 1500
+        sessionIds: []
