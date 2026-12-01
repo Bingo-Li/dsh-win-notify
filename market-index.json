@@ -29,11 +29,11 @@
       "versions": [
         {
           "version": "0.1.0",
-          "publishTimestamp": 1796040000,
+          "publishTimestamp": 1796105656,
           "source": {
             "type": "git",
-            "url": "https://github.com/REPLACE_ME/dsh-win-notify.git",
-            "commit": "0000000000000000000000000000000000000000"
+            "url": "https://github.com/Bingo-Li/dsh-win-notify.git",
+            "commit": "49eac7bdb1360d12dd33b1c88a16913eb14118b3"
           },
           "engines": { "dsh": ">=0.2.0 <0.3.0" }
         }
