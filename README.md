@@ -79,3 +79,13 @@ If a toast does not appear, check these two files first: `LOADED` + `APPLIED` co
 ## License
 
 MIT.
+
+## Install from DSH market index
+
+Add this index URL in **Plugins → Discover → Add index**:
+
+```
+https://raw.githubusercontent.com/Bingo-Li/dsh-win-notify/main/market-index.json
+```
+
+Then find **Windows Desktop Notifications (dsh-win-notify)** in the list and install `0.1.0`. Restart DSH once after install, then open **Plugins → dsh-win-notify → Configure** to set the notification triggers. The package source is https://github.com/Bingo-Li/dsh-win-notify .
